@@ -1,6 +1,6 @@
-# RSC-PCCTAE — organização e análise documental
+# agentic-rsc
 
-Repositório para reunir, analisar e instruir pedidos de **Reconhecimento de Saberes e Competências (RSC)** de servidores técnico-administrativos em educação (PCCTAE). O trabalho prioriza rastreabilidade normativa, análise individual das evidências, prevenção de dupla contagem e fundamentação defensável da pontuação.
+**agentic-rsc** é um assistente para organização, leitura e análise técnico-documental de pedidos de **Reconhecimento de Saberes e Competências (RSC)** de servidores técnico-administrativos em educação (TAE/PCCTAE). Ele apoia o inventário e processamento de evidências, a extração de requisitos normativos, o enquadramento dos fatos comprovados, a prevenção de dupla contagem e a elaboração rastreável de relatórios e requerimentos.
 
 > Este material é apoio técnico-documental e não substitui a análise da Comissão de RSC, da instituição de lotação ou orientação jurídica.
 
