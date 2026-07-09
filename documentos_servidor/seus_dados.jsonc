@@ -1,0 +1,64 @@
+{
+  // Nome completo do servidor, como deve constar no formulário e nos documentos.
+  "nome": "",
+
+  // Número SIAPE; use apenas algarismos, se essa for a convenção da instituição.
+  "siape": "",
+
+  // Denominação oficial do cargo efetivo.
+  "cargo": "",
+
+  // Data de ingresso em Instituição Federal de Ensino, preferencialmente no formato AAAA-MM-DD.
+  "data_ingresso_ife": "",
+
+  // Escolha uma opção do formulário: A, B, C, D ou E.
+  "nivel_classificacao": "",
+
+  // Unidade de exercício/lotação atual.
+  "lotacao": "",
+
+  // Função ou encargo atual, se houver; deixe vazio se não houver.
+  "funcao_ou_encargo": "",
+
+  // Telefone de contato para o formulário; preencha somente se necessário ao protocolo.
+  "telefone": "",
+
+  // E-mail de contato para o formulário; preencha somente se necessário ao protocolo.
+  "email": "",
+
+  // Escolha uma opção do formulário: RSC-I, RSC-II, RSC-III, RSC-IV, RSC-V ou RSC-VI.
+  "nivel_rsc_pretendido": "",
+
+  // Pontuação mínima do nível pretendido, conforme a norma vigente. Exemplo: 52.
+  "pontuacao_minima_necessaria": null,
+
+  // Total de pontos efetivamente apresentado no requerimento. Deixe null até o cálculo final.
+  "pontuacao_total_apresentada": null,
+
+  // Número de critérios específicos usados no requerimento. Deixe null até o cálculo final.
+  "quantidade_criterios_especificos": null,
+
+  // Pontuação excedente/banco de pontos após a concessão. Deixe null até o cálculo final.
+  "pontuacao_total_excedente": null,
+
+  // Saldo de pontos de concessão anterior, se houver; use 0 na ausência de saldo confirmado.
+  "saldo_pontuacao_concessao_anterior": null,
+
+  // Número do processo da concessão anterior de RSC-PCCTAE; deixe vazio se não houver.
+  "numero_processo_concessao_anterior": "",
+
+  // Marque como true apenas após conferência, na etapa de assinatura do requerimento.
+  "declaracoes_conformidade": {
+    // Declara que os fatos ocorreram no exercício do cargo.
+    "fatos_ocorreram_no_exercicio_do_cargo": false,
+
+    // Declara que as atividades não foram usadas em requerimentos anteriores.
+    "atividades_nao_foram_usadas_em_requerimentos_anteriores": false,
+
+    // Declara que a documentação é autêntica e comprova as atividades apresentadas.
+    "documentacao_e_autentica_e_suficiente": false,
+
+    // Declara ciência de responsabilidade administrativa, civil e penal por informações falsas.
+    "ciente_das_responsabilidades_por_informacoes_falsas": false
+  }
+}

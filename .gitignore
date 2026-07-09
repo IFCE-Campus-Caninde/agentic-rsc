@@ -1,0 +1,26 @@
+# Metadados de streams alternativos do Windows
+*.Zone.Identifier
+*:Zone.Identifier
+
+# Artefatos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Artefatos de editor/IDE
+.vscode/
+.idea/
+
+# Logs e temporários
+*.log
+*.tmp
+
+# Artefatos de trabalho temporários (texto extraído de PDFs)
+_trabalho/
+
+# Evidências, índices e análises de casos podem conter dados pessoais.
+# Mantenha somente os marcadores de diretório no repositório.
+documentos_servidor/*
+!documentos_servidor/.gitkeep
+!documentos_servidor/seus_dados.jsonc
+analise/*
+!analise/.gitkeep
