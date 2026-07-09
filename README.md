@@ -1,49 +1,60 @@
 # agentic-rsc
 
-**agentic-rsc** é um assistente para organização, leitura e análise técnico-documental de pedidos de **Reconhecimento de Saberes e Competências (RSC)** de servidores técnico-administrativos em educação (TAE/PCCTAE). Ele apoia o inventário e processamento de evidências, a extração de requisitos normativos, o enquadramento dos fatos comprovados, a prevenção de dupla contagem e a elaboração rastreável de relatórios e requerimentos.
+O **agentic-rsc** é um assistente para organizar e instruir pedidos de **Reconhecimento de Saberes e Competências (RSC)** de servidores técnico-administrativos em educação (TAE/PCCTAE). Ele ajuda a inventariar evidências, ler normas, identificar documentos relevantes, organizar a fundamentação e preparar relatórios e requerimentos rastreáveis.
 
-> Este material é apoio técnico-documental e não substitui a análise da Comissão de RSC, da instituição de lotação ou orientação jurídica.
+> É uma ferramenta de apoio. A decisão sobre o RSC cabe à instituição e à comissão competente; valide o resultado antes de assinar ou protocolar qualquer peça.
 
-## Organização
+## Para quem é este projeto
+
+Use este projeto se você é servidor, representante ou profissional de apoio e deseja reunir a documentação de um caso de RSC de forma organizada para análise por um agente de IA. Não é necessário organizar os arquivos por categorias predefinidas: o agente examinará as subpastas e o conteúdo dos documentos.
+
+## Como começar
+
+1. **Revise as normas.** Confira os documentos em `normas/` e acrescente o regulamento da sua instituição, comunicados e normas posteriores que se apliquem ao seu caso.
+2. **Preencha seus dados.** Edite `documentos_servidor/seus_dados.jsonc`. Os comentários indicam o que preencher conforme o formulário da Portaria MEC nº 608/2026. Informe somente dados necessários.
+3. **Adicione as evidências.** Coloque certificados, diplomas, portarias, declarações, boletins, publicações, relatórios ou outros comprovantes em `documentos_servidor/`. Você pode criar as subpastas que desejar.
+4. **Peça a análise.** Informe ao agente que os documentos foram adicionados e solicite inventário, processamento e análise para RSC. Ele deve extrair o conteúdo de novos arquivos, atualizar o índice e só então avaliar o enquadramento e a pontuação.
+5. **Revise o resultado.** Consulte os arquivos gerados em `analise/`: índice documental, matriz de critérios, relatório, formulário e checklist. Confirme dados, documentos, cálculos, pendências e exigências da sua instituição antes do protocolo.
+
+## O que o agente deve entregar
+
+Em uma análise completa, espere receber:
+
+- inventário dos arquivos, com identificação de cópias, lacunas e qualidade da prova;
+- texto extraído dos documentos para evitar leituras repetidas de PDFs e imagens;
+- requisitos normativos e critérios aplicáveis, com referência à fonte;
+- quadro de enquadramento e pontuação por documento;
+- cenários, riscos de glosa, pendências de prova e recomendações;
+- relatório e, quando aplicável, formulário de requerimento para conferência e assinatura.
+
+O agente não deve tratar nomes de arquivo ou de pasta como prova suficiente, pontuar cópias duas vezes nem preencher lacunas de prova por suposição.
+
+## Estrutura do projeto
 
 ```text
-normas/                 Normas e formulários oficiais aplicáveis
-documentos_servidor/    Evidências do servidor, organizadas livremente em subpastas
-analise/                Índices, enquadramentos, relatório e formulário preenchido
-AGENTS.md               Procedimentos operacionais e histórico de continuidade
+normas/                 Normas, formulários e regulamentos aplicáveis
+documentos_servidor/    Seus dados básicos e documentos comprobatórios
+analise/                Índice, matrizes, relatório, formulário e checklist do caso
+AGENTS.md               Instruções operacionais destinadas ao agente de IA
 ```
 
-Os documentos em `documentos_servidor/` devem ser examinados **recursivamente**. Cópias presentes em `documentos_boletins/` servem para comprovar publicação e proveniência; não devem ser pontuadas novamente.
+Os documentos podem estar em qualquer subpasta de `documentos_servidor/`; mantenha nomes de arquivos claros quando possível. Cópias e republicações podem reforçar a proveniência, mas em regra não representam fatos adicionais para pontuação.
 
-## Referências principais
+## Normas de referência disponíveis
 
 - [Decreto nº 13.048, de 3 de julho de 2026](normas/decreto_13048_2026.md): critérios, procedimentos e anexos de pontuação do RSC-PCCTAE.
-- [Portaria MEC nº 608, de 7 de julho de 2026](normas/portaria_MEC_608_2026_formulario_RSC.md): modelo padrão mínimo de formulário de requerimento.
+- [Portaria MEC nº 608, de 7 de julho de 2026](normas/portaria_MEC_608_2026_formulario_RSC.md): formulário padrão mínimo de requerimento.
 
-## Uso em um novo caso
+Esses arquivos são referências iniciais. Antes do protocolo, confirme a vigência, as regras de transição e eventuais exigências complementares da sua Instituição Federal de Ensino.
 
-1. Inclua normas e regulamentos institucionais aplicáveis em `normas/`.
-2. Preencha `documentos_servidor/seus_dados.jsonc` com os dados básicos do formulário da Portaria MEC nº 608/2026. O agente usa essas informações para identificar corretamente o servidor nos documentos e preparar as peças; revise todos os dados antes do protocolo.
-3. Adicione as evidências do servidor em `documentos_servidor/`; proteja seu acesso, pois podem conter dados pessoais.
-4. Aplique a skill de [processamento de documentos](.agents/skills/processamento-documentos/SKILL.md) antes da classificação. Ela cria extrações reutilizáveis e atualiza o índice.
-5. Produza em `analise/` o índice, a matriz de critérios, o relatório e o formulário necessários, com a mesma proteção de acesso dedicada às evidências.
+## Privacidade e uso responsável
 
-Não há análise, relatório, formulário nem evidência de um servidor incluídos nesta versão do repositório.
+Evidências funcionais e dados do formulário podem conter dados pessoais. Restrinja o acesso aos arquivos e inclua apenas o necessário para o pedido.
 
-> **Atenção sobre dados pessoais:** Caso faça um fork desse repositório, tenha cuidado de não deixar público nenhum documento com dados pessoais. O autor deste repositório não se responsabiliza por vazamento de dados pessoais de terceiros. A responsabilidade é do usuário que publica o repositório.
+> **Atenção sobre dados pessoais:** caso faça um fork deste repositório, não publique documentos, análises, extrações nem o conteúdo preenchido de `seus_dados.jsonc` sem anonimização adequada. A responsabilidade pela divulgação é de quem publica o material.
 
-## Fluxo de trabalho
+O autor não se responsabiliza pelo mau uso da ferramenta, por conclusões adotadas sem validação humana competente ou pela divulgação indevida de informações. O uso de LLMs e demais serviços de IA está condicionado às políticas de privacidade, retenção e tratamento de dados do serviço escolhido. Antes de enviar documentos a um serviço externo, avalie a necessidade, minimize dados pessoais e verifique a conformidade com as regras aplicáveis.
 
-1. Adicionar normas em `normas/` e evidências em `documentos_servidor/`.
-2. Atualizar o inventário, identificando duplicatas e qualidade/proveniência de cada prova.
-3. Extrair os critérios diretamente da norma vigente e relacionar cada documento a um item específico.
-4. Calcular a pontuação sem dupla contagem, com referência normativa e ressalvas explícitas.
-5. Atualizar relatório, formulário e checklist de protocolo.
+## Uso da documentação interna
 
-Ao incluir novos documentos, revise primeiro o [AGENTS.md](AGENTS.md) e atualize os artefatos de análise afetados. Dados pessoais e documentos comprobatórios devem ser tratados com acesso restrito; não publique este repositório sem a devida revisão e anonimização.
-
-## Licença e uso
-
-Não há licença declarada. Os documentos podem conter dados pessoais e evidências funcionais; use-os exclusivamente para a finalidade administrativa legítima e conforme as regras aplicáveis de proteção de dados.
-
-O autor não se responsabiliza pelo mau uso do sistema, por conclusões adotadas sem validação humana competente ou pela divulgação indevida de informações. O uso de LLMs ou outros serviços de IA está condicionado às políticas de privacidade, retenção e tratamento de dados do serviço escolhido. Antes de enviar documentos a um serviço externo, avalie a necessidade, minimize dados pessoais e verifique sua conformidade com as regras aplicáveis.
+Este README explica o uso do projeto por pessoas. As instruções técnicas e obrigatórias para agentes de IA estão em [AGENTS.md](AGENTS.md). Não é necessário editar esse arquivo para iniciar um novo caso.

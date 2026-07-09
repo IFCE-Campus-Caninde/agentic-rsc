@@ -1,5 +1,7 @@
 # AGENTS.md
 
+> Instruções operacionais destinadas a agentes de IA. Usuários humanos devem começar pelo `README.md`.
+
 ## 1) Finalidade do projeto
 
 Este repositório organiza evidências e produz análises técnico-documentais para pedidos de **Reconhecimento de Saberes e Competências (RSC-PCCTAE)**. Ele pode ser reutilizado para diferentes servidores, instituições e conjuntos documentais.
