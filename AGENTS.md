@@ -49,6 +49,14 @@ Essas normas são o ponto de partida atual, **não uma presunção permanente de
 
 O índice documental é o artefato operacional prioritário e deve ser atualizado antes de qualquer reavaliação substancial.
 
+### Diretórios ignorados pelo Git
+
+Os diretórios `documentos_servidor/`, `analise/` e `_trabalho/` podem conter arquivos ignorados pelo `.gitignore` para prevenir o versionamento de dados pessoais e artefatos do caso. Isso **não** os exclui do escopo de trabalho do agente.
+
+1. Não use `git ls-files`, `git status` nem uma busca iniciada na raiz do repositório como inventário desses diretórios: essas operações podem omitir arquivos ignorados.
+2. Para cada diretório acima, faça a varredura diretamente nele, com a ferramenta de listagem/leitura ou com `glob` cujo `path` seja o próprio diretório (por exemplo, `path: "_trabalho"`), e só então leia os arquivos retornados.
+3. O `.gitignore` é medida de proteção contra commits acidentais, não autorização para desconsiderar evidências, índices ou extrações locais.
+
 ### Inventário obrigatório
 
 1. Varrer recursivamente `normas/` e `documentos_servidor/`.

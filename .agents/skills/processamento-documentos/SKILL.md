@@ -10,10 +10,11 @@ Esta skill é a etapa obrigatória entre a entrada do arquivo e a classificaçã
 ## Escopo e regras de processamento
 
 1. Varra recursivamente o escopo solicitado em `documentos_servidor/` e, quando necessário, `normas/`.
-2. Consulte primeiro `analise/indice_documentos_consolidado.md` e `_trabalho/extraido/` para identificar arquivos já processados e reutilizar o resultado existente.
-3. Processe somente arquivos novos, alterados ou explicitamente indicados pelo usuário. Não reexecute extração/OCR de arquivos já processados, exceto se a fonte mudou, a extração estiver insuficiente/corrompida, houver falha material ou o usuário solicitar.
-4. Não classifique para RSC, não calcule pontos e não infira fatos que o arquivo não demonstre. Limite-se a descrição documental, proveniência, legibilidade e conteúdo verificável.
-5. Dados pessoais devem ser minimizados no resumo e no handoff. Preserve no texto extraído apenas o que for indispensável para identificar/autenticar o documento; não replique CPF, endereço, telefone, assinatura ou QR code em sínteses.
+2. `documentos_servidor/`, `analise/` e `_trabalho/` podem ser ignorados pelo Git e ainda assim fazem parte do caso. Não use `git ls-files`, `git status` ou uma busca iniciada na raiz do repositório para inventariá-los: esses meios podem ocultar arquivos ignorados. Varra cada diretório diretamente; ao usar `glob`, defina o `path` como o próprio diretório-alvo (por exemplo, `path: "_trabalho"`), antes de ler os arquivos encontrados.
+3. Consulte primeiro `analise/indice_documentos_consolidado.md` e `_trabalho/extraido/` diretamente para identificar arquivos já processados e reutilizar o resultado existente.
+4. Processe somente arquivos novos, alterados ou explicitamente indicados pelo usuário. Não reexecute extração/OCR de arquivos já processados, exceto se a fonte mudou, a extração estiver insuficiente/corrompida, houver falha material ou o usuário solicitar.
+5. Não classifique para RSC, não calcule pontos e não infira fatos que o arquivo não demonstre. Limite-se a descrição documental, proveniência, legibilidade e conteúdo verificável.
+6. Dados pessoais devem ser minimizados no resumo e no handoff. Preserve no texto extraído apenas o que for indispensável para identificar/autenticar o documento; não replique CPF, endereço, telefone, assinatura ou QR code em sínteses.
 
 ## Saídas obrigatórias por arquivo
 
