@@ -25,6 +25,17 @@ _trabalho/extraido/<caminho-relativo-da-fonte>.<extensao>.md
 
 Exemplo: `documentos_servidor/evidencias/ato.pdf` gera `_trabalho/extraido/documentos_servidor/evidencias/ato.pdf.md`.
 
+Quando uma única fonte reunir documentos autônomos (por exemplo, um PDF que contenha certificado, declaração e publicação distintos), priorize extrações Markdown separadas por subdocumento. O Markdown do arquivo principal passa a funcionar como índice do conjunto, com a lista dos subdocumentos, seus intervalos de páginas e links/caminhos para as extrações individuais. Não separe páginas que comprovadamente formem frente e verso, anexos, histórico ou continuação do mesmo documento.
+
+Nomeie as extrações filhas de forma estável e ordenável, por exemplo:
+
+```text
+_trabalho/extraido/documentos_servidor/evidencias/ato.pdf.subdocumento-01.md
+_trabalho/extraido/documentos_servidor/evidencias/ato.pdf.subdocumento-02.md
+```
+
+Cada extração filha deve ter seu próprio frontmatter e incluir, além dos campos aplicáveis abaixo, `fonte_principal`, `paginas_fonte_principal` e `identificador_subdocumento`. Exemplo: `fonte_principal: documentos_servidor/evidencias/ato.pdf`, `paginas_fonte_principal: "3-4"` e `identificador_subdocumento: subdocumento-02`. O `sha256` permanece o da fonte principal; não atribua hash fictício a um intervalo de páginas.
+
 Todo Markdown processado começa com frontmatter YAML compacto. Ele é a fonte de leitura rápida pelo agente principal e deve conter somente valores comprovados ou `não identificado`:
 
 ```yaml
@@ -47,13 +58,13 @@ limitacoes: <nenhuma ou descrição curta>
 ---
 ```
 
-Após o frontmatter, usar as seções `# Transcrição/extração`, `## Elementos verificáveis` e `## Observações de legibilidade`. Distinguir texto extraído de anotações do processador. Para documentos multipágina, indicar a página de cada elemento relevante.
+Após o frontmatter, usar as seções `# Transcrição/extração`, `## Elementos verificáveis` e `## Observações de legibilidade`. Distinguir texto extraído de anotações do processador. Para documentos multipágina, indicar a página de cada elemento relevante. No índice de uma fonte composta, usar também `## Subdocumentos identificados`, com identificador, tipo, páginas e caminho da extração filha; se os limites forem incertos, registrar isso e manter o conjunto sem segmentação artificial.
 
 O campo `resumo_indice` deve ter no máximo 240 caracteres e informar: tipo documental, fato central, emissor/período ou data e principal atributo mensurável (por exemplo, carga horária), quando existir. Ele deve permitir a triagem do índice sem abrir a extração.
 
 ## Estratégia de extração por formato
 
-1. **PDF com camada de texto:** extrair texto nativo primeiro (por exemplo, `pdftotext` ou biblioteca PDF). Conferir se a saída contém conteúdo material suficiente e preservar marcação de página.
+1. **PDF com camada de texto:** extrair texto nativo primeiro (por exemplo, `pdftotext` ou biblioteca PDF). Conferir se a saída contém conteúdo material suficiente e preservar marcação de página. Antes da consolidação, verificar se o PDF é composto por documentos autônomos; quando os limites forem verificáveis, aplicar a segmentação prevista em `Saídas obrigatórias por arquivo`.
 2. **PDF escaneado, imagem ou PDF com texto deficiente:** renderizar apenas as páginas necessárias em imagem com resolução legível (idealmente 200–300 DPI). Solicitar ou delegar a um agente/modelo com suporte à visão a leitura das imagens. A transcrição visual deve registrar páginas examinadas e trechos incertos.
 3. **PDF híbrido:** aproveitar texto nativo nas páginas legíveis e usar visão apenas nas páginas sem camada útil, carimbos, verso, tabelas ou assinaturas relevantes.
 4. **Planilhas, DOCX, HTML e texto:** usar o extrator nativo apropriado e preservar a estrutura útil (abas, títulos, tabelas e cabeçalhos). Não converter em imagem sem necessidade.
@@ -69,13 +80,13 @@ O campo `resumo_indice` deve ter no máximo 240 caracteres e informar: tipo docu
 
 ## Atualização do índice e resposta de handoff
 
-Após criar ou reaproveitar extrações, atualizar `analise/indice_documentos_consolidado.md` para cada arquivo afetado com caminho, tipo, `resumo_indice`, metadados úteis, método/local da extração, hash ou referência de controle, qualidade, duplicidade e estado `processado — aguarda classificação`.
+Após criar ou reaproveitar extrações, atualizar `analise/indice_documentos_consolidado.md` para cada arquivo afetado com caminho, tipo, `resumo_indice`, metadados úteis, método/local da extração, hash ou referência de controle, qualidade, duplicidade e estado `processado — aguarda classificação`. Para fonte composta, registre o arquivo principal como conjunto e cada subdocumento como entrada própria, indicando o intervalo de páginas e o caminho da extração filha. Os subdocumentos não são fatos adicionais por si só: a classificação posterior deve verificar duplicidade e complementaridade.
 
 Ao concluir, responda ao agente solicitante em formato curto:
 
 ```text
 Processados: <quantidade> | Reaproveitados: <quantidade> | Pendentes: <quantidade>
-- <caminho>: <tipo_documental>; <resumo_indice>; extração: <caminho>; confiança: <alta/média/baixa>.
+- <caminho> [páginas <intervalo, se subdocumento>]: <tipo_documental>; <resumo_indice>; extração: <caminho>; confiança: <alta/média/baixa>.
 Pendências: <arquivos ilegíveis, necessidade de visão, ou nenhuma>.
 ```
 
