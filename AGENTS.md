@@ -29,8 +29,15 @@ O arquivo `documentos_servidor/seus_dados.jsonc` é um modelo comentado para os 
 
 ### Normas de referência atualmente disponíveis
 
+- `normas/lei_15367_2026_RSC_PCCTAE.md` — Lei nº 15.367, de 30 de março de 2026: institui o RSC-PCCTAE e altera a Lei nº 11.091/2005 (arts. 12-B a 12-I), com níveis e percentuais de IQ.
 - `normas/decreto_13048_2026.md` — Decreto nº 13.048, de 3 de julho de 2026, com critérios e anexos de pontuação do RSC-PCCTAE.
 - `normas/portaria_MEC_608_2026_formulario_RSC.md` — Portaria MEC nº 608, de 7 de julho de 2026, com o formulário padrão mínimo de requerimento.
+- `normas/resolucao_consup_426_2026_regimento_CRSC_PCCTAE_IFCE.md` — Resolução CONSUP/IFCE nº 426/2026: regimento interno da CRSC-PCCTAE do IFCE (composição, avaliação por 3 membros, prazos, SEI/SIPPAG).
+- `normas/portaria_5307_2026_CRSC_PCCTAE_IFCE.md` — Portaria nº 5307/GABR/REITORIA, de 21/07/2026: institui a CRSC-PCCTAE do IFCE (composição paritária, mandato de 2 anos).
+- `normas/portaria_normativa_432_2026_fluxo_RSC_IFCE.md` — Portaria Normativa nº 432/GABR/REITORIA, de 24/07/2026: fluxo processual e procedimentos internos do RSC-PCCTAE no IFCE (SIPPAG, comissões avaliadoras, recursos).
+- `normas/nota_informativa_1_2026_CRSC_PCCTAE_IFCE.md` — Nota Informativa nº 1/2026 da Comissão RSC-TAE/PROGEP/Reitoria-IFCE (SEI 23255.005394/2026-43): documentos aceitos e entendimentos por critério do Decreto nº 13.048/2026; 55 critérios, 7 critérios e 75 pontos para o maior nível.
+
+As normas do IFCE (Resolução 426/2026, Portaria 5307/2026, Portaria Normativa 432/2026 e Nota Informativa 1/2026) refletem o entendimento e os procedimentos de uma IFE específica. Ao aplicar o projeto em outra instituição, conferir o regulamento local e o entendimento da comissão competente.
 
 Essas normas são o ponto de partida atual, **não uma presunção permanente de vigência ou suficiência**. Antes de cálculo ou protocolo, conferir publicações posteriores, regulamento da IFE e regras de transição aplicáveis.
 
@@ -107,6 +114,11 @@ Sempre que criar ou alterar um artefato relevante, atualizar o registro abaixo c
 | `analise/formulario_requerimento_RSC_PCCTAE_*.md` | Formulário | Preparar requerimento a partir do modelo oficial vigente | Conferir campos, anexos, dados pessoais e assinatura antes do protocolo | Ativo quando aplicável |
 | `normas/decreto_13048_2026.md` | Norma em Markdown | Disponibilizar texto de referência do Decreto nº 13.048/2026 | Usar com verificação de vigência e de atualizações posteriores | Ativo — sujeito a confirmação de vigência |
 | `normas/portaria_MEC_608_2026_formulario_RSC.md` | Norma em Markdown | Disponibilizar modelo da Portaria MEC nº 608/2026 | Usar com verificação de vigência e exigências complementares da IFE | Ativo — sujeito a confirmação de vigência |
+| `normas/lei_15367_2026_RSC_PCCTAE.md` | Norma em Markdown | Disponibilizar texto de referência da Lei nº 15.367/2026 no que se refere ao RSC-PCCTAE (arts. 12-B a 12-I da Lei nº 11.091/2005) | Usar com verificação de vigência e de atualizações posteriores | Ativo — sujeito a confirmação de vigência |
+| `normas/resolucao_consup_426_2026_regimento_CRSC_PCCTAE_IFCE.md` | Norma em Markdown (IFCE) | Disponibilizar o regimento interno da CRSC-PCCTAE do IFCE (composição, avaliação, prazos, SEI/SIPPAG) | Aplicável ao IFCE; conferir regulamento local em outras IFEs | Ativo — específica do IFCE |
+| `normas/portaria_5307_2026_CRSC_PCCTAE_IFCE.md` | Norma em Markdown (IFCE) | Disponibilizar a Portaria nº 5307/2026 que institui a CRSC-PCCTAE do IFCE (composição paritária e mandato; relação nominal de membros suprimida) | Aplicável ao IFCE; conferir publicação oficial para a composição completa | Ativo — específica do IFCE |
+| `normas/portaria_normativa_432_2026_fluxo_RSC_IFCE.md` | Norma em Markdown (IFCE) | Disponibilizar o fluxo processual e os procedimentos internos do RSC-PCCTAE no IFCE | Aplicável ao IFCE; conferir texto oficial integral na fonte | Ativo — específica do IFCE |
+| `normas/nota_informativa_1_2026_CRSC_PCCTAE_IFCE.md` | Norma em Markdown (IFCE) | Disponibilizar a Nota Informativa nº 1/2026 da CRSC-PCCTAE/PROGEP/Reitoria-IFCE, com documentos aceitos e entendimentos por critério do Decreto nº 13.048/2026 | Aplicável ao IFCE; conferir entendimento local da IFE | Ativo — específica do IFCE |
 
 ### Checklist de handoff
 

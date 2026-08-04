@@ -42,10 +42,15 @@ Os documentos podem estar em qualquer subpasta de `documentos_servidor/`; manten
 
 ## Normas de referência disponíveis
 
+- [Lei nº 15.367, de 30 de março de 2026](normas/lei_15367_2026_RSC_PCCTAE.md): institui o RSC-PCCTAE e altera a Lei nº 11.091/2005, com os níveis e percentuais de IQ.
 - [Decreto nº 13.048, de 3 de julho de 2026](normas/decreto_13048_2026.md): critérios, procedimentos e anexos de pontuação do RSC-PCCTAE.
 - [Portaria MEC nº 608, de 7 de julho de 2026](normas/portaria_MEC_608_2026_formulario_RSC.md): formulário padrão mínimo de requerimento.
+- [Resolução CONSUP/IFCE nº 426, de 16 de julho de 2026](normas/resolucao_consup_426_2026_regimento_CRSC_PCCTAE_IFCE.md): regimento interno da CRSC-PCCTAE do IFCE.
+- [Portaria nº 5307/GABR/REITORIA, de 21 de julho de 2026](normas/portaria_5307_2026_CRSC_PCCTAE_IFCE.md): institui a CRSC-PCCTAE do IFCE.
+- [Portaria Normativa nº 432/GABR/REITORIA, de 24 de julho de 2026](normas/portaria_normativa_432_2026_fluxo_RSC_IFCE.md): fluxo processual e procedimentos internos do RSC-PCCTAE no IFCE.
+- [Nota Informativa nº 1/2026 da CRSC-PCCTAE do IFCE](normas/nota_informativa_1_2026_CRSC_PCCTAE_IFCE.md): documentos aceitos e entendimentos por critério do Decreto nº 13.048/2026.
 
-Esses arquivos são referências iniciais. Antes do protocolo, confirme a vigência, as regras de transição e eventuais exigências complementares da sua Instituição Federal de Ensino.
+Esses arquivos são referências iniciais. As normas do IFCE refletem o entendimento e os procedimentos de uma instituição específica; em outra IFE, confira o regulamento local. Antes do protocolo, confirme a vigência, as regras de transição e eventuais exigências complementares da sua Instituição Federal de Ensino.
 
 ## Privacidade e uso responsável
 
